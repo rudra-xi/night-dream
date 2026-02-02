@@ -1,26 +1,32 @@
 @import "tailwindcss";
 
+/* --- Variables & Theme --- */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+	--background: oklch(0.1965 0.0277 199.29);
+	--foreground: oklch(0.9025 0.0269 34.98);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--font-noto: var(--font-noto);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* --- Base Styles --- */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+	background: var(--background);
+	color: var(--foreground);
+	font-family: var(--font-noto), Arial, Helvetica, sans-serif;
+}
+
+/* --- Navigation --- */
+nav {
+	/* z-60: High enough to clear standard UI elements and sticky headers (typically z-50) */
+	@apply flex items-center justify-center w-full px-4 py-2 z-60 fixed;
+}
+nav > ul {
+	@apply flex items-center justify-between w-full text-xs uppercase;
+}
+ul > li {
+	@apply hover:scale-95 transition-all duration-300 ease-in-out cursor-pointer tracking-widest;
 }
