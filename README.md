@@ -5,8 +5,7 @@ An immersive digital gallery experience designed to showcase artwork through sea
 ---
 
 ![Night Dream preview](public/preview.png)
-**Live Demo:** [Night Dream](https://night-dream.vercel.app/)
-
+**Live Demo:** [Night Dream](https://night-dream-peach.vercel.app/)
 ---
 
 ## Features ✨
