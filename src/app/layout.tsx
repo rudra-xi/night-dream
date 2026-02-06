@@ -40,12 +40,12 @@ export const metadata: Metadata = {
 		title: "NightDream — A Journey Through Twilight Art",
 		description:
 			"Experience a curated collection of nocturnal imagery, featuring deep blues, ethereal glows, and cinematic dreamscapes.",
-		url: "https://night-dream.vercel.app/",
+		url: "https://night-dream-peach.vercel.app/",
 		type: "website",
 		siteName: "NightDream",
 		images: [
 			{
-				url: "https://night-dream.vercel.app/og-image.jpg",
+				url: "https://night-dream-peach.vercel.app/og-image.jpg",
 				width: 1200,
 				height: 630,
 				alt: "NightDream – A surreal landscape under a moonlit sky",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
 		description:
 			"A curated, scroll-first viewing experience of nocturnal digital art and surreal photography.",
 		creator: "rudra-xi",
-		images: ["https://night-dream.vercel.app/og-image.jpg"],
+		images: ["https://night-dream-peach.vercel.app/og-image.jpg"],
 	},
 };
 
